@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JokiJago</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .brand-btn {
+      background-color: #6c757d;
+      color: white;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-weight: bold;
+    }
+    .nav-btn {
+      background-color: #4a5a82;
+      color: white;
+      border-radius: 10px;
+      margin-left: 5px;
+    }
+    .game-img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    .game-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-3">
+  <!-- Header Navigation -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <button class="brand-btn border-0">JokiJago</button>
+    <div>
+      <button class="nav-btn btn border-0">kategori</button>
+      <button class="nav-btn btn border-0">tentang</button>
+      <button class="nav-btn btn border-0">masuk</button>
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <div class="mb-4">
+    <img src="https://i.pinimg.com/736x/66/9c/0f/669c0fed01c222ba65b91f926fb99026.jpg" class="img-fluid w-100 h-25 rounded" alt="Banner">
+  </div>
+
+  <!-- Search Bar -->
+  <div class="mb-5">
+    <div class="input-group">
+      <input type="text" class="form-control rounded-start bg-light" placeholder="cari">
+      <button class="btn btn-success rounded-end" type="button">cari</button>
+    </div>
+  </div>
+
+  <!-- Game List -->
+  <div class="game-item">
+    <img src="https://kissfmmedan.com/wp-content/uploads/2022/02/Garena-Free-Fire.jpg" class="game-img me-3" alt="FreeFire">
+    <div><strong>FreeFire</strong></div>
+  </div>
+
+  <div class="game-item">
+    <img src="https://mmc.tirto.id/image/otf/640x0/2018/03/23/ilustrasi-mobile-legends--istimewa_ratio-16x9.jpg" class="game-img me-3" alt="MobileLegend">
+    <div><strong>MobileLegend</strong></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
